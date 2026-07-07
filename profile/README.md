@@ -1,4 +1,4 @@
-Looking for a smarter way to trade and save? **Hantec Trader** is a prop trading platform offering funded trading accounts, structured evaluation challenges, and professional trading conditions designed to help traders scale with discipline. You can now get an **exclusive 25% discount** by using the promo code: **INVEST** when you register or purchase a challenge.
+Looking for a smarter way to trade and save? **Hantec Trader** is a prop trading platform offering funded trading accounts, structured evaluation challenges, and professional trading conditions designed to help traders scale with discipline. You can now get an **exclusive 25% discount** by using the promo code: **INVEST** when you register or purchase a challenge!
 
 💎 **Why Choose Hantec Trader?**
 Hantec Trader is known for its trusted trading environment, transparent rules, and structured funding programs that support both new and experienced traders aiming to grow consistently.
